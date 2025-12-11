@@ -1,0 +1,39 @@
+# Budget Buddy Templates - Backend Dependencies
+# These are all the Python packages needed to run the backend
+
+# ===== WEB FRAMEWORK =====
+# Flask is our web framework - it handles HTTP requests
+Flask==3.0.0
+
+# Gunicorn is a production-grade web server
+# Render uses this to run your Flask app
+gunicorn==21.2.0
+
+# ===== STRIPE =====
+# Stripe Python library for processing payments and webhooks
+stripe==7.8.0
+
+# ===== EMAIL =====
+# SendGrid for sending delivery emails
+sendgrid==6.11.0
+
+# ===== GOOGLE SHEETS =====
+# Google API libraries for logging to Google Sheets
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.111.0
+
+# ===== UTILITIES =====
+# python-dotenv for loading environment variables from .env file (local development only)
+python-dotenv==1.0.0
+
+# ===== NOTES =====
+# To install all dependencies:
+#   pip install -r requirements.txt
+#
+# To upgrade all dependencies (be careful, test thoroughly after!):
+#   pip install --upgrade -r requirements.txt
+#
+# Versions are pinned to ensure consistency
+# You can change them if needed, but test everything after updating!

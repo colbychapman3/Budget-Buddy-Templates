@@ -1,0 +1,14 @@
+# Procfile for Render
+# This tells Render how to start your web server
+
+# The "web" process is the main HTTP server
+# We use gunicorn (production server) to run our Flask app
+# 
+# Command breakdown:
+#   gunicorn          = Production WSGI server
+#   app:app           = Run the "app" object from app.py
+#   --bind 0.0.0.0:$PORT = Listen on all interfaces, use PORT from environment
+#   --workers 1       = Number of worker processes (1 is fine for free tier)
+#   --timeout 120     = Allow up to 120 seconds for requests (webhooks can take a bit)
+
+web: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120

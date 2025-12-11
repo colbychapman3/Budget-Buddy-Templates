@@ -1,0 +1,201 @@
+# Budget Buddy Templates - Git Ignore File
+# Files and folders that should NOT be committed to git
+
+# =============================================================================
+# SECRETS & CREDENTIALS (NEVER COMMIT THESE!)
+# =============================================================================
+
+# Environment variables (contains API keys!)
+.env
+.env.local
+.env.*.local
+
+# Service account credentials
+*.json
+!data/products.json
+!docs/data/products.json
+!package.json
+!package-lock.json
+
+# =============================================================================
+# PYTHON
+# =============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+venv.bak/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# =============================================================================
+# IDEs & EDITORS
+# =============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# =============================================================================
+# OPERATING SYSTEM
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# LOGS & DATABASES
+# =============================================================================
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# =============================================================================
+# TEMPORARY FILES
+# =============================================================================
+
+temp/
+tmp/
+*.tmp
+*.bak
+*.backup
+*.cache
+
+# =============================================================================
+# PROJECT SPECIFIC
+# =============================================================================
+
+# Don't commit actual spreadsheet files if you put them here
+*.xlsx
+*.xls
+*.ods
+!specs/*.xlsx
+
+# Don't commit screenshots/images if they're large
+# (Better to host them externally anyway)
+# docs/assets/images/
+
+# =============================================================================
+# NOTES
+# =============================================================================
+
+# This .gitignore ensures you don't accidentally commit:
+# - API keys and secrets (.env, *.json credentials)
+# - Local development files (venv/, __pycache__/)
+# - IDE-specific files (.vscode/, .idea/)
+# - OS-specific files (.DS_Store, Thumbs.db)
+# 
+# If you need to commit a specific JSON file (like products.json),
+# add it explicitly with: git add -f path/to/file.json
+# 
+# Or add an exception above like: !data/products.json

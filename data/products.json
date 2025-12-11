@@ -1,0 +1,172 @@
+[
+  {
+    "id": "monthly-budget-v1",
+    "name": "Monthly Budget Spreadsheet",
+    "slug": "monthly-budget-spreadsheet",
+    "category": "budgeting",
+    "description": "Take control of your finances with our comprehensive monthly budgeting tool. Track income, expenses, and savings goals all in one place.",
+    "long_description": "Perfect for individuals and families who want to gain control over their monthly spending. This spreadsheet includes an intuitive dashboard, income tracking, expense categorization with budget limits, and savings goal tracking. See exactly where your money goes and make informed financial decisions.",
+    "features": [
+      "Visual dashboard showing budget health at a glance",
+      "Income tracking from multiple sources",
+      "Expense tracking by category with budget limits",
+      "Automatic calculations for remaining budget",
+      "Savings goals with progress tracking",
+      "Color-coded warnings when over budget",
+      "Easy-to-follow instructions included"
+    ],
+    "price_usd": 9.99,
+    "files": [
+      {
+        "name": "Monthly Budget Spreadsheet.xlsx",
+        "type": "google_sheets",
+        "share_url": "PLACEHOLDER_UPDATE_AFTER_UPLOAD",
+        "file_id": "PLACEHOLDER_UPDATE_AFTER_UPLOAD"
+      }
+    ],
+    "preview_images": [
+      "PLACEHOLDER_UPDATE_WITH_SCREENSHOT_URLS"
+    ],
+    "status": "active",
+    "version": "1.0",
+    "stripe_product_id": "",
+    "stripe_price_id": "",
+    "stripe_payment_link": ""
+  },
+  {
+    "id": "debt-payoff-v1",
+    "name": "Debt Payoff Calculator",
+    "slug": "debt-payoff-calculator",
+    "category": "debt",
+    "description": "Create your personalized debt freedom plan using proven Snowball or Avalanche methods. See exactly when you'll be debt-free!",
+    "long_description": "This powerful calculator helps you create a realistic debt payoff plan. Compare Snowball vs Avalanche methods to see which saves you the most money. Get a month-by-month payoff schedule, see how extra payments accelerate your timeline, and celebrate milestones along the way.",
+    "features": [
+      "Compare Snowball vs Avalanche payoff methods",
+      "Month-by-month payoff schedule",
+      "Calculate total interest savings",
+      "See exact debt-free date",
+      "Track payoff milestones and celebrations",
+      "Visualize the snowball effect in action",
+      "Works with credit cards, loans, and any debt"
+    ],
+    "price_usd": 12.99,
+    "files": [
+      {
+        "name": "Debt Payoff Calculator.xlsx",
+        "type": "google_sheets",
+        "share_url": "PLACEHOLDER_UPDATE_AFTER_UPLOAD",
+        "file_id": "PLACEHOLDER_UPDATE_AFTER_UPLOAD"
+      }
+    ],
+    "preview_images": [
+      "PLACEHOLDER_UPDATE_WITH_SCREENSHOT_URLS"
+    ],
+    "status": "active",
+    "version": "1.0",
+    "stripe_product_id": "",
+    "stripe_price_id": "",
+    "stripe_payment_link": ""
+  },
+  {
+    "id": "emergency-fund-v1",
+    "name": "Emergency Fund Tracker",
+    "slug": "emergency-fund-tracker",
+    "category": "savings",
+    "description": "Build your financial safety net with confidence. Track progress toward your 3-6 month emergency fund goal with motivational milestones.",
+    "long_description": "Financial experts agree: an emergency fund is the foundation of financial security. This tracker helps you build 3-6 months of expenses with clear goals, progress tracking, and motivational milestones to keep you on track. Includes savings strategies and monthly goal setting.",
+    "features": [
+      "Set your emergency fund goal (3, 4, 5, or 6 months)",
+      "Visual progress bar toward your goal",
+      "Track all contributions and withdrawals",
+      "Monthly savings goals with status tracking",
+      "Celebrate milestones ($100, $500, $1,000, etc.)",
+      "Built-in savings strategy ideas",
+      "Calculate when you'll be fully funded"
+    ],
+    "price_usd": 8.99,
+    "files": [
+      {
+        "name": "Emergency Fund Tracker.xlsx",
+        "type": "google_sheets",
+        "share_url": "PLACEHOLDER_UPDATE_AFTER_UPLOAD",
+        "file_id": "PLACEHOLDER_UPDATE_AFTER_UPLOAD"
+      }
+    ],
+    "preview_images": [
+      "PLACEHOLDER_UPDATE_WITH_SCREENSHOT_URLS"
+    ],
+    "status": "active",
+    "version": "1.0",
+    "stripe_product_id": "",
+    "stripe_price_id": "",
+    "stripe_payment_link": ""
+  },
+  {
+    "id": "annual-expenses-v1",
+    "name": "Annual Expense Planner",
+    "slug": "annual-expense-planner",
+    "category": "planning",
+    "description": "Never be surprised by 'unexpected' expenses again! Plan and save for annual expenses like insurance, taxes, and holidays throughout the year.",
+    "long_description": "Stop scrambling when insurance premiums or property taxes are due. This planner helps you identify all your annual and irregular expenses, calculate how much to save each month, and track your progress. Includes calendar view, savings tracker, and payment log.",
+    "features": [
+      "List all annual and irregular expenses",
+      "Calculate monthly savings needed",
+      "Track savings progress by expense",
+      "Calendar view of upcoming expenses",
+      "Payment tracker with confirmation numbers",
+      "Category breakdown (insurance, taxes, holidays, etc.)",
+      "Alerts for expenses due soon"
+    ],
+    "price_usd": 10.99,
+    "files": [
+      {
+        "name": "Annual Expense Planner.xlsx",
+        "type": "google_sheets",
+        "share_url": "PLACEHOLDER_UPDATE_AFTER_UPLOAD",
+        "file_id": "PLACEHOLDER_UPDATE_AFTER_UPLOAD"
+      }
+    ],
+    "preview_images": [
+      "PLACEHOLDER_UPDATE_WITH_SCREENSHOT_URLS"
+    ],
+    "status": "active",
+    "version": "1.0",
+    "stripe_product_id": "",
+    "stripe_price_id": "",
+    "stripe_payment_link": ""
+  },
+  {
+    "id": "net-worth-v1",
+    "name": "Net Worth Dashboard",
+    "slug": "net-worth-dashboard",
+    "category": "wealth-tracking",
+    "description": "Track your overall financial progress with a comprehensive net worth dashboard. See the big picture with assets, liabilities, and trends over time.",
+    "long_description": "Your net worth is your ultimate financial scorecard. This dashboard helps you track all assets (cash, investments, property) and liabilities (debts, loans) in one place. Watch your net worth grow over time with historical tracking, goal setting, and financial health insights.",
+    "features": [
+      "Track all assets (cash, investments, property, vehicles)",
+      "Track all liabilities (mortgages, loans, credit cards)",
+      "Automatic net worth calculation",
+      "Historical tracking with trend charts",
+      "Set short-term and long-term net worth goals",
+      "Financial health insights and ratios",
+      "Milestone tracking (first $100K, $250K, etc.)"
+    ],
+    "price_usd": 11.99,
+    "files": [
+      {
+        "name": "Net Worth Dashboard.xlsx",
+        "type": "google_sheets",
+        "share_url": "PLACEHOLDER_UPDATE_AFTER_UPLOAD",
+        "file_id": "PLACEHOLDER_UPDATE_AFTER_UPLOAD"
+      }
+    ],
+    "preview_images": [
+      "PLACEHOLDER_UPDATE_WITH_SCREENSHOT_URLS"
+    ],
+    "status": "active",
+    "version": "1.0",
+    "stripe_product_id": "",
+    "stripe_price_id": "",
+    "stripe_payment_link": ""
+  }
+]
